@@ -18,8 +18,15 @@ Almost everyone carries their phone with them, far fewer have a pen and paper. O
 A person playing cornhole at a BBQ can pull up our app on their phone's browser and keep score.
 
 ## Notes for Project requirements:
-### Database purpose - holding game materials
-### Technologies using - materialize (or bulma or another css framework)
+### Database purpose - 
+holding game materials
+### Technologies using - 
+materialize (or bulma or another css framework)
+### Roles - 
+Kelly - back end
+Todd - back end and front end
+Cecile - front end
+Stefan - ?
 
 ## Layout:
 1. Landing
