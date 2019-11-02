@@ -30,5 +30,5 @@ A person playing cornhole at a BBQ can pull up our app on their phone's browser 
 3. Game State Page (where players input the current score)
 
 ## Future:
-* Users can set more parameters like timers and more complex variable and rule sets/conditionals
+* Users can set more parameters like timers and more complex variable and rule sets/conditionals, other game states
 * Game play aids - hour glass, spinners, pick random player
